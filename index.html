@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183b34">
+  <meta name="description" content="Build a Romanian restaurant in Yuen Long, Hong Kong. A cosy, endless restaurant tycoon with David and Tracy.">
+  <title>Transylvania · A Romanian Restaurant in Yuen Long</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside class="sidebar" aria-label="Game navigation">
+      <a class="brand" href="#restaurant" data-nav="restaurant" aria-label="Transylvania restaurant home">
+        <span class="brand-mark">T<span>✳</span></span>
+        <span class="brand-name">transylvania<small>Romanian table · Yuen Long</small></span>
+      </a>
+      <div class="district-tag"><span class="live-dot"></span> YUEN LONG, HONG KONG</div>
+      <nav class="nav-list" id="nav-list"></nav>
+      <div class="sidebar-bottom">
+        <div class="save-status"><span class="save-dot"></span><span id="save-status">Progress saved</span></div>
+        <button class="side-save" type="button" data-action="save"><span>↥</span> Save a snapshot</button>
+        <div class="version-label">SERVICE NO. <span id="service-no">001</span> <span>·</span> YOUR STORY CONTINUES</div>
+      </div>
+    </aside>
+
+    <div class="main-frame">
+      <header class="topbar">
+        <div class="breadcrumbs"><span class="eyebrow" id="district-label">NEW TERRITORIES · HK</span><span class="crumb-sep">/</span><strong id="page-title">The dining room</strong></div>
+        <div class="topbar-actions">
+          <div class="service-chip"><span class="service-light"></span><span id="service-state">OPEN FOR LUNCH</span></div>
+          <div class="date-chip"><span class="date-icon">◷</span><span><b id="time-label">11:15</b><small id="date-label">MON · DAY 01</small></span></div>
+          <div class="cash-chip"><span class="cash-symbol">HK$</span><span><b id="cash-label">36,000</b><small>AVAILABLE CASH</small></span></div>
+          <div class="speed-picker" aria-label="Simulation speed"><button data-speed="0" title="Pause" aria-label="Pause">Ⅱ</button><button data-speed="1" class="selected" title="Normal speed" aria-label="Normal speed">1×</button><button data-speed="2" title="Fast speed" aria-label="Fast speed">2×</button><button data-speed="3" title="Very fast" aria-label="Very fast">3×</button></div>
+        </div>
+      </header>
+
+      <main id="main-content" class="content-area" tabindex="-1"></main>
+      <footer class="footer-note"><span>✦</span> A small Romanian table in a big, wonderful neighbourhood. <span class="footer-year">Yuen Long · Since Day 1</span></footer>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <input id="import-file" class="visually-hidden" type="file" accept="application/json,.json">
+  <script src="./src/data.js"></script>
+  <script src="./src/engine.js"></script>
+  <script src="./src/app.js"></script>
+</body>
+</html>
